@@ -1,0 +1,39 @@
+// pages/student.js
+import Image from "next/image";
+
+export default function Student() {
+  // JSON object
+  const student = {
+    name: "Jyothi Chava",
+    rollNumber: "21CS123",
+    department: "Computer Science",
+    profileImage: "/profile.jpg", // put any image inside public/profile.jpg
+  };
+
+  return (
+    <div style={{
+      width: "350px",
+      margin: "40px auto",
+      padding: "20px",
+      border: "1px solid #ccc",
+      borderRadius: "10px",
+      textAlign: "center",
+      fontFamily: "Arial"
+    }}>
+      
+      {/* Profile Image */}
+      <Image 
+        src={student.profileImage}
+        width={150}
+        height={150}
+        alt="Student Image"
+        style={{ borderRadius: "50%" }}
+      />
+
+      {/* Student Details */}
+      <h2>{student.name}</h2>
+      <p><strong>Roll Number:</strong> {student.rollNumber}</p>
+      <p><strong>Department:</strong> {student.department}</p>
+    </div>
+  );
+}
